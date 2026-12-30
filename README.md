@@ -33,8 +33,6 @@ proto/
   src/com/eta/dateweather/
     DateWeatherApp.java            轻量事件入口与 root 监听进程管理
     DateWeatherWidgetProvider.java 部件刷新 / 点击跳转 / 天气库读取
-apk/
-  dateweather-1.2.apk              1.2 版可安装安装包
 build.sh                           原构建脚本（aapt2 + javac + d8 + apksigner）
 说明.txt                            备份说明与功能备注
 ```
@@ -50,11 +48,14 @@ build.sh                           原构建脚本（aapt2 + javac + d8 + apksig
 
 构建产物为 `DateWeatherWidget.apk`，流程：aapt2 compile → aapt2 link → javac → d8 → 打包 dex → apksigner 签名。
 
-## 安装包校验
+## 安装包（未纳入 git）
 
-- 文件：`apk/dateweather-1.2.apk`
+二进制 APK 不随本仓库源码提交；安装包随原始附件提供：
+
+- 文件名：`dateweather-1.2.apk`
 - 大小：55,817 字节
 - MD5：`af254f615e15001bac19e5e47207efa0`
+- 原始附件：https://aka.doubaocdn.com/s/tfrFGUwhQA
 
 ## 备注
 
