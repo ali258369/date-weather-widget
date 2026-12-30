@@ -33,7 +33,9 @@ proto/
   src/com/eta/dateweather/
     DateWeatherApp.java            轻量事件入口与 root 监听进程管理
     DateWeatherWidgetProvider.java 部件刷新 / 点击跳转 / 天气库读取
+apk/            APK 的 base64 分片（见下节复原脚本）
 build.sh                           原构建脚本（aapt2 + javac + d8 + apksigner）
+reconstruct-apk.sh                 从分片复原 dateweather-1.2.apk
 说明.txt                            备份说明与功能备注
 ```
 
@@ -48,13 +50,21 @@ build.sh                           原构建脚本（aapt2 + javac + d8 + apksig
 
 构建产物为 `DateWeatherWidget.apk`，流程：aapt2 compile → aapt2 link → javac → d8 → 打包 dex → apksigner 签名。
 
-## 安装包（未纳入 git）
+## 安装包（base64 分片入库）
 
-二进制 APK 不随本仓库源码提交；安装包随原始附件提供：
+受上传通道限制，二进制 APK 无法直接作为可安装文件提交，故安装包以 base64 文本分片存放在 `apk/` 目录（`apk/dateweather-1.2.apk.b64.00`、`apk/parts/`、`apk/parts2/`）。
+
+复原方法：
+
+```
+bash reconstruct-apk.sh
+```
+
+脚本按固定顺序拉取全部分片拼接、`base64 -d` 解码生成 `dateweather-1.2.apk`，并打印 MD5 供核对。
 
 - 文件名：`dateweather-1.2.apk`
 - 大小：55,817 字节
-- MD5：`af254f615e15001bac19e5e47207efa0`
+- MD5：`af254f615e15001bac19e5e47207efa0`（已用远端分片解码核对一致）
 - 原始附件：https://aka.doubaocdn.com/s/tfrFGUwhQA
 
 ## 备注
