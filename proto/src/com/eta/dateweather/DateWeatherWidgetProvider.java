@@ -402,9 +402,9 @@ public class DateWeatherWidgetProvider extends AppWidgetProvider {
             "ic_hour_haze",              // 53
             "ic_hour_sunny_day",         // 54
             "ic_hour_sunny_day",         // 55
-            "ic_hour_cloudy_day",         // 56
-            "ic_hour_cloudy_day",         // 57
-            "ic_hour_cloudy_day",         // 58
+            "ic_hour_cloudy_day",        // 56
+            "ic_hour_cloudy_day",        // 57
+            "ic_hour_cloudy_day",        // 58
             "ic_hour_overcast",          // 59
             "ic_hour_wind",              // 60
             "ic_hour_wind",              // 61
@@ -415,7 +415,7 @@ public class DateWeatherWidgetProvider extends AppWidgetProvider {
             "ic_hour_tornado",           // 66
             "ic_hour_typhoon",           // 67
             "ic_hour_sunny_night",       // 68
-            "ic_hour_cloudy_night",       // 69
+            "ic_hour_cloudy_night",      // 69
             "ic_sunrise",                // 70
             "ic_sunset"                  // 71
     };
