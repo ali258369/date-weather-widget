@@ -1,0 +1,10 @@
+# 签名密钥不入库
+*.keystore
+*.jks
+*.bks
+
+# 构建中间产物
+build/
+gen/
+classes/
+dex/

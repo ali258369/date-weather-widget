@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/date_weather_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center"
+    android:background="@android:color/transparent">
+
+    <TextView
+        android:id="@+id/date_text"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:includeFontPadding="false"
+        android:textSize="22dp"
+        android:textColor="#FFFFFFFF"
+        android:forceDarkAllowed="false"
+        android:text="" />
+
+    <ImageView
+        android:id="@+id/divider_line"
+        android:layout_width="0.333dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:gravity="center_vertical"
+        android:background="#FFFFFFFF"
+        android:forceDarkAllowed="false" />
+
+    <ImageView
+        android:id="@+id/weather_icon"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:gravity="center_vertical"
+        android:forceDarkAllowed="false"
+        android:src="@drawable/ic_hour_sunny_day"
+        android:contentDescription="@null" />
+
+    <TextView
+        android:id="@+id/weather_temp"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginStart="7dp"
+        android:gravity="center_vertical"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:includeFontPadding="false"
+        android:textSize="22dp"
+        android:textColor="#FFFFFFFF"
+        android:forceDarkAllowed="false"
+        android:text="--°" />
+</LinearLayout>
