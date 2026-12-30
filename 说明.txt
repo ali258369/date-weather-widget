@@ -1,0 +1,21 @@
+日期和天气（中转）小部件 —— 源码与安装包备份
+================================================
+备份日期：2026-12-30
+
+应用信息
+- 应用名称：日期和天气（中转）
+- 包名：com.eta.dateweather
+- 版本：versionName 1.2 / versionCode 3
+- minSdk 28，targetSdk 35
+
+目录内容
+- proto/                        完整源码（AndroidManifest.xml、res/ 资源、src/com/eta/dateweather/*.java）
+- 构建脚本.sh                   原 build.sh，使用 aapt2 + javac + d8 + apksigner 构建签名 APK
+- debug.keystore                调试签名密钥（storepass/keypass 均为 android），用于复现签名构建
+- 日期和天气中转小部件-1.2.apk  最新可安装安装包（与工程根目录 DateWeatherWidget.apk 一致）
+
+功能简述
+- 4×1 日期+天气横条桌面小部件
+- 点击可跳转日历/天气
+- 通过 root inotify 监听系统天气数据库实时刷新（ColorOS 天气数据）
+- 构建方式：在 Linux 环境运行构建脚本.sh（需 aapt2、android.jar 35、d8、apksigner），产物输出为 DateWeatherWidget.apk
